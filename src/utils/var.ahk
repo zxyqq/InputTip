@@ -107,6 +107,7 @@ enableJABSupport := readIni("enableJABSupport", 0)
 hotkey_CN := readIni('hotkey_CN', '')
 ; 快捷键: 切换到英文
 hotkey_EN := readIni('hotkey_EN', '')
+hotkey_EN2 := readIni('hotkey_EN2', '')
 ; 快捷键: 切换到大写锁定
 hotkey_Caps := readIni('hotkey_Caps', '')
 ; 快捷键: 软件启停

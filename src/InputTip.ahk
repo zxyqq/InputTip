@@ -52,6 +52,11 @@ if (hotkey_CN) {
         Hotkey(hotkey_CN, switch_CN)
     }
 }
+if (hotkey_EN2) {
+    try {
+        Hotkey(hotkey_EN2, switch_EN)
+    }
+}
 if (hotkey_EN) {
     try {
         Hotkey(hotkey_EN, switch_EN)
